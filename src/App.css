@@ -1,0 +1,75 @@
+.gap-10{
+    gap: 10px;
+}
+
+.blur-4{
+    filter: blur(4px);
+}
+
+.boder-1{
+    border: 1px solid black;
+}
+
+.boder-2{
+    border: 2px solid black;
+}
+
+.boder-black{
+    border-color: black;
+}
+
+.boder-white{
+    border-color: white;
+}
+
+.pad-5{
+    padding: 5px;
+}
+
+.round-10{
+    border-radius: 10px;
+}
+
+.w50{
+    width: 50px;
+}
+
+.m-10{
+    margin-bottom: 10px;
+}
+
+.h50{
+    height: 50px;
+}
+
+.flex-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-poggers{
+    background-color: rgba(18, 18, 18, 1);
+}
+
+.cl-white{
+    color: white;
+}
+
+.f-bold{
+    font-weight: bold;
+}
+
+.btn-none{
+  background: inherit; /* Removes the default background color or image */
+  border: none;      /* Removes the default border */
+  padding: 0;        /* Removes default padding */
+  margin: 0;         /* Removes default margin */
+  font: inherit;     /* Inherits the font from the parent element */
+  cursor: pointer;   /* Keeps the hand cursor pointer to indicate interactivity */
+  outline: none;     /* Removes the outline that appears on focus in some browsers */
+  appearance: none;  /* Removes browser-specific default UI styling */
+  text-align: inherit; /* Inherits text alignment */
+  color: inherit;
+  border-radius: 0;
+}
